@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -10,11 +11,10 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
     href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
-    rel="stylesheet"
-  />
+    rel="stylesheet" />
 
   <style>
-    /* hola maquina aqui te dejo un cambio pepepe================= VARIABLES DE DISEÑO ================= */
+    /* hola maquina aqui te dejo un cambio pepepe================= VARIABLES DE DISEÑO segundo cambio pepepe ================= */
     :root {
       --bg-dark: #070812;
       --bg-midnight: #0d1024;
@@ -33,7 +33,9 @@
     }
 
     /* ================= RESET BASE ================= */
-    *, *::before, *::after {
+    *,
+    *::before,
+    *::after {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
@@ -144,8 +146,15 @@
     }
 
     @keyframes pulseSeal {
-      0%, 100% { transform: scale(1); }
-      50% { transform: scale(1.07); }
+
+      0%,
+      100% {
+        transform: scale(1);
+      }
+
+      50% {
+        transform: scale(1.07);
+      }
     }
 
     .envelope-eyebrow {
@@ -686,6 +695,7 @@
     }
   </style>
 </head>
+
 <body class="envelope-open-lock">
   <!-- Canvas para partículas/estrellas de fondo y confeti -->
   <canvas id="stars-canvas" aria-hidden="true"></canvas>
@@ -789,7 +799,8 @@
           <h3>Lugar</h3>
           <p id="detailPlace">Salón Mirador Dorado</p>
           <small id="detailAddress">Av. Principal #123, Centro</small>
-          <a id="mapLink" href="https://maps.google.com" target="_blank" rel="noopener noreferrer" class="btn btn-glass detail-map-btn">
+          <a id="mapLink" href="https://maps.google.com" target="_blank" rel="noopener noreferrer"
+            class="btn btn-glass detail-map-btn">
             Ver ubicación en mapa ↗
           </a>
         </article>
@@ -876,7 +887,8 @@
 
             <div class="form-group full">
               <label for="guestMessage">Mensaje para el cumpleañero</label>
-              <textarea id="guestMessage" name="guestMessage" placeholder="Escribe tus buenos deseos o algún comentario..."></textarea>
+              <textarea id="guestMessage" name="guestMessage"
+                placeholder="Escribe tus buenos deseos o algún comentario..."></textarea>
             </div>
           </div>
 
@@ -894,7 +906,8 @@
 
         <!-- Lista local guardada en localStorage -->
         <div class="rsvp-list-box" id="rsvpListBox">
-          <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:14px;">
+          <div
+            style="display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:14px;">
             <strong style="color: var(--gold);">Confirmaciones guardadas en este navegador</strong>
             <button type="button" class="btn btn-glass" id="clearListBtn" style="padding:7px 14px; font-size:0.78rem;">
               Limpiar lista
@@ -1202,4 +1215,5 @@
     });
   </script>
 </body>
+
 </html>
